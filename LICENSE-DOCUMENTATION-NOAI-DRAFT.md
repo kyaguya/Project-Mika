@@ -2,7 +2,7 @@
 
 **Status:** Draft for review; not yet approved as a final legal instrument.
 
-This proposed license applies only to written documentation and other non-software materials expressly identified as covered by this license (the **Materials**). It does not apply to source code licensed under Apache-2.0, third-party materials, or files carrying a different explicit license.
+This proposed license applies only to the written files expressly listed in `LICENSES.md` under "Documentation files proposed for restricted terms" (the **Materials**). It does not apply to software source code licensed under Apache-2.0, third-party materials, or files carrying a different explicit license.
 
 ## 1. Permission to read
 
@@ -34,4 +34,4 @@ This document is a proposed contractual and copyright notice; its enforceability
 
 ## 6. Draft status
 
-This text is not final and must not be represented as a legally validated or universally enforceable license. Before adoption, the rights holder should confirm ownership and authority, define the covered files, select governing law and dispute terms where appropriate, and obtain qualified legal review.
+This text is not final and must not be represented as a legally validated or universally enforceable license. Before adoption, the rights holder should approve the exact covered-file list, confirm ownership and authority, select governing law and dispute terms where appropriate, and obtain qualified legal review.
